@@ -1,0 +1,1 @@
+[test wiki](https://github.com/shatynska/dro.psypra/wiki/test-wiki)
